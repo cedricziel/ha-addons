@@ -5,6 +5,15 @@
 
 * bump tarampampam/curl from 8.10.1 to 8.11.0 in /tempo ([#117](https://github.com/cedricziel/ha-addons/issues/117)) ([b4b88c2](https://github.com/cedricziel/ha-addons/commit/b4b88c25ceb716263c58311083c25b7ab762fbf7))
 
+## [1.1.17](https://github.com/cedricziel/ha-addons/compare/tempo-1.1.16...tempo-1.1.17) (2026-12-19)
+
+
+### Bug Fixes
+
+* bump grafana/tempo from 3.0.3 to 3.1.0 in /tempo ([#396](https://github.com/cedricziel/ha-addons/issues/396)) ([3ad39bf](https://github.com/cedricziel/ha-addons/commit/3ad39bf1ca72e3de627df9147acbb134caf99a5b))
+* bump grafana/tempo from 3.1.0 to 3.1.1 in /tempo ([#407](https://github.com/cedricziel/ha-addons/issues/407)) ([157a79f](https://github.com/cedricziel/ha-addons/commit/157a79f4c513e3d8a5f7eb1db6b0ce9fd20a62f4))
+* bump grafana/tempo from 3.1.1 to 3.1.2 in /tempo ([#423](https://github.com/cedricziel/ha-addons/issues/423)) ([60cf6b7](https://github.com/cedricziel/ha-addons/commit/60cf6b7f984575a8d9e075ac50bf202a868447ba))
+
 ## [1.1.16](https://github.com/cedricziel/ha-addons/compare/tempo-1.1.15...tempo-1.1.16) (2026-08-22)
 
 
