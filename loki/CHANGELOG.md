@@ -1,5 +1,12 @@
 <!-- https://developers.home-assistant.io/docs/add-ons/presentation#keeping-a-changelog -->
 
+## [1.2.6](https://github.com/cedricziel/ha-addons/compare/loki-1.2.5...loki-1.2.6) (2026-12-19)
+
+
+### Bug Fixes
+
+* bump grafana/loki from 3.6.4 to 3.7.11 in /loki ([#420](https://github.com/cedricziel/ha-addons/issues/420)) ([5707dc3](https://github.com/cedricziel/ha-addons/commit/5707dc3c491457cc0296817d563351368f4160f2))
+
 ## [1.2.5](https://github.com/cedricziel/ha-addons/compare/loki-1.2.4...loki-1.2.5) (2026-04-03)
 
 
