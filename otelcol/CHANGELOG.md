@@ -1,5 +1,12 @@
 <!-- https://developers.home-assistant.io/docs/add-ons/presentation#keeping-a-changelog -->
 
+## [0.12.24](https://github.com/cedricziel/ha-addons/compare/otelcol-0.12.23...otelcol-0.12.24) (2026-12-19)
+
+
+### Bug Fixes
+
+* bump open-telemetry/opentelemetry-collector-releases/opentelemetry-collector-contrib ([#422](https://github.com/cedricziel/ha-addons/issues/422)) ([8b09197](https://github.com/cedricziel/ha-addons/commit/8b09197fc7a063df537c2a5d88717b38a725f7e8))
+
 ## [0.12.23](https://github.com/cedricziel/ha-addons/compare/otelcol-0.12.22...otelcol-0.12.23) (2026-10-23)
 
 
