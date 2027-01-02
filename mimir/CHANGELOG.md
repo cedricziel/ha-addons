@@ -1,5 +1,17 @@
 <!-- https://developers.home-assistant.io/docs/add-ons/presentation#keeping-a-changelog -->
 
+## [1.1.19](https://github.com/cedricziel/ha-addons/compare/mimir-1.1.18...mimir-1.1.19) (2027-01-02)
+
+
+### Bug Fixes
+
+* bump grafana/mimir from 3.2.2 to 3.2.3 in /mimir ([#408](https://github.com/cedricziel/ha-addons/issues/408)) ([6545dcf](https://github.com/cedricziel/ha-addons/commit/6545dcfd63629ed21dec207d9acdeb0e0bed0b2c))
+* bump grafana/mimir from 3.2.3 to 3.2.7 in /mimir ([#421](https://github.com/cedricziel/ha-addons/issues/421)) ([24cffa9](https://github.com/cedricziel/ha-addons/commit/24cffa9a01a113eb34ad05d0927d5a8ee9acd6cc))
+* bump grafana/mimir from 3.2.7 to 3.2.8 in /mimir ([#427](https://github.com/cedricziel/ha-addons/issues/427)) ([8efe281](https://github.com/cedricziel/ha-addons/commit/8efe2816530527607cff450a140189f852afa604))
+* bump telegraf from 1.40.1 to 1.40.2 in /mimir ([#401](https://github.com/cedricziel/ha-addons/issues/401)) ([4acc5e0](https://github.com/cedricziel/ha-addons/commit/4acc5e052d37ef708f871ce146923117537af6f8))
+* bump telegraf from 1.40.2 to 1.40.4 in /mimir ([#419](https://github.com/cedricziel/ha-addons/issues/419)) ([816a8a3](https://github.com/cedricziel/ha-addons/commit/816a8a36c3d3d3add6b7c8a069726109e0dbb87c))
+* bump telegraf from 1.40.4 to 1.41.0 in /mimir ([#426](https://github.com/cedricziel/ha-addons/issues/426)) ([9e38222](https://github.com/cedricziel/ha-addons/commit/9e382228e92e8716d9c628227ae375b875513600))
+
 ## [1.1.18](https://github.com/cedricziel/ha-addons/compare/mimir-1.1.17...mimir-1.1.18) (2026-10-13)
 
 
